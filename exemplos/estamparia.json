@@ -1,0 +1,254 @@
+{
+ "producao/sublimacao": {
+  "chaves": "sublimar sublimatica transfer papel",
+  "ramos": {
+   "tecido": {
+    "texto": "Sublimação só fixa em fibra sintética. O ideal é poliéster branco ou bem claro, 100% ou com no mínimo 70% de poliéster. Em algodão a tinta não fixa e sai na lavagem.",
+    "chaves": "algodao malha camiseta serve funciona",
+    "refs": [
+     "materiais/tecidos/poliester"
+    ]
+   },
+   "cor-do-tecido": {
+    "texto": "A tinta sublimática é transparente e não tem branco. Por isso não aparece em tecido preto ou escuro. Para peça escura use DTF ou serigrafia com base branca.",
+    "chaves": "preta preto escura escuro camiseta",
+    "refs": [
+     "producao/dtf/tecido"
+    ]
+   },
+   "temperatura": {
+    "texto": "Faixa usual para camiseta de poliéster: 190 a 200 °C, por 30 a 60 segundos, com pressão média. Siga sempre a ficha do papel e da tinta.",
+    "chaves": "graus calor tempo prensa segundos",
+    "refs": []
+   },
+   "caneca": {
+    "texto": "Caneca precisa ter camada de resina para sublimação. Faixa usual: 180 a 200 °C por 120 a 180 segundos em prensa de caneca, com a arte espelhada.",
+    "chaves": "canecas xicara porcelana",
+    "refs": []
+   },
+   "espelhar": {
+    "texto": "A arte de sublimação é impressa espelhada, porque o papel vira de frente para o tecido.",
+    "chaves": "espelhada inverter virar arte",
+    "refs": []
+   }
+  }
+ },
+ "producao/dtf": {
+  "chaves": "direct film filme po hot melt",
+  "ramos": {
+   "tecido": {
+    "texto": "DTF aplica em algodão, poliéster, misto e jeans, em peça clara ou escura, porque leva uma camada de tinta branca por baixo da cor.",
+    "chaves": "preta preto escura algodao jeans serve qualquer",
+    "refs": []
+   },
+   "temperatura": {
+    "texto": "Faixa usual para aplicar DTF: 150 a 165 °C por 10 a 15 segundos, pressão média a firme. Retire o filme frio ou morno, conforme o tipo.",
+    "chaves": "graus calor tempo prensa segundos aplicar",
+    "refs": []
+   },
+   "arquivo": {
+    "texto": "Arquivo para DTF: PNG com fundo transparente, 300 DPI no tamanho final. Evite sombra muito fraca, porque o branco por baixo aparece nas bordas.",
+    "chaves": "png fundo transparente enviar arte resolucao",
+    "refs": [
+     "arte/arquivo/resolucao"
+    ]
+   },
+   "traco-minimo": {
+    "texto": "Linha muito fina solta no DTF. Use traço de pelo menos 0,5 mm e letra com 2 mm de altura ou mais.",
+    "chaves": "linha fina letra pequena detalhe minimo",
+    "refs": []
+   },
+   "soltando": {
+    "texto": "Estampa DTF soltando costuma ser temperatura ou pressão baixa, umidade na peça ou filme retirado quente demais. Pré-aqueça 5 segundos, aplique e faça uma segunda prensagem com papel por cima.",
+    "chaves": "descolando descolou solta caindo desgrudou problema",
+    "refs": []
+   }
+  }
+ },
+ "producao/serigrafia": {
+  "chaves": "silk silkscreen tela rodo",
+  "ramos": {
+   "quando-usar": {
+    "texto": "Serigrafia compensa em quantidade, com poucas cores chapadas. Cada cor pede uma tela, por isso tiragem pequena com muitas cores sai melhor em DTF.",
+    "chaves": "compensa vale quantidade muitas pecas",
+    "refs": [
+     "producao/dtf/tecido"
+    ]
+   },
+   "base-branca": {
+    "texto": "Em tecido escuro a serigrafia leva uma base branca antes das cores, com cura intermediária, para a cor não apagar.",
+    "chaves": "preto escuro fundo branco cobertura",
+    "refs": []
+   },
+   "separacao": {
+    "texto": "Para serigrafia a arte é separada por cor, uma tela para cada tinta. Degradê vira retícula, de 35 a 55 linhas por polegada em malha.",
+    "chaves": "reticula cores separar fotolito degrade",
+    "refs": []
+   },
+   "cura": {
+    "texto": "Tinta plastisol cura perto de 160 °C na tinta, por cerca de 1 minuto. Se craquelar ao esticar, a cura foi insuficiente.",
+    "chaves": "secar curar plastisol temperatura rachando",
+    "refs": []
+   }
+  }
+ },
+ "producao/vinil": {
+  "chaves": "recorte plotter termocolante",
+  "ramos": {
+   "quando-usar": {
+    "texto": "Vinil termocolante é bom para nome, número e forma simples de uma cor. Desenho com muitos detalhes demora para depilar.",
+    "chaves": "nome numero time futebol uniforme",
+    "refs": []
+   },
+   "temperatura": {
+    "texto": "Faixa usual do vinil termocolante: 150 a 160 °C por 10 a 15 segundos. O vinil para nylon pede menos calor.",
+    "chaves": "graus calor prensa tempo",
+    "refs": []
+   },
+   "arquivo": {
+    "texto": "Para recorte a arte precisa ser vetor, com contorno fechado e sem linhas sobrepostas.",
+    "chaves": "vetor plotter cortar corte",
+    "refs": [
+     "arte/vetor/o-que-e"
+    ]
+   }
+  }
+ },
+ "materiais/tecidos": {
+  "chaves": "malha camiseta pano composicao",
+  "ramos": {
+   "algodao": {
+    "texto": "Algodão é confortável e absorve suor. Aceita DTF, serigrafia e vinil. Não serve para sublimação. Pode encolher na primeira lavagem.",
+    "chaves": "encolhe encolher lavagem",
+    "refs": [
+     "producao/dtf/tecido"
+    ]
+   },
+   "poliester": {
+    "texto": "Poliéster seca rápido e não amassa. É o tecido da sublimação. Em DTF e vinil use menos calor para não marcar o tecido.",
+    "chaves": "dry fit esporte brilho marca",
+    "refs": []
+   },
+   "misto": {
+    "texto": "Malha PV e PA mistura poliéster com viscose ou algodão. Sublimação em malha mista fica desbotada, com aspecto envelhecido, porque só o poliéster segura a tinta.",
+    "chaves": "pv viscose poliviscose desbotada",
+    "refs": []
+   },
+   "gramatura": {
+    "texto": "Gramatura é o peso do tecido por metro quadrado. Camiseta comum fica entre 150 e 180 g/m². Abaixo disso fica fina e pode ficar transparente.",
+    "chaves": "grossa fina peso transparente",
+    "refs": []
+   }
+  }
+ },
+ "arte/arquivo": {
+  "chaves": "imagem enviar formato cliente",
+  "ramos": {
+   "resolucao": {
+    "texto": "Para imprimir bem use 300 DPI no tamanho final. Uma estampa de 30 cm precisa de cerca de 3.543 pixels no lado. Divida os pixels por 118 para saber quantos centímetros dá.",
+    "chaves": "dpi pixels qualidade tamanho pixelada borrada",
+    "refs": []
+   },
+   "whatsapp": {
+    "texto": "Imagem enviada como foto no WhatsApp perde qualidade. Peça para enviar como documento, em PNG, PDF ou no arquivo original.",
+    "chaves": "zap foto perde qualidade mandar",
+    "refs": []
+   },
+   "print-de-tela": {
+    "texto": "Print de tela costuma ter poucos pixels e sai borrado na estampa. Dá para redesenhar ou ampliar, mas o ideal é o arquivo original.",
+    "chaves": "captura screenshot celular borrada",
+    "refs": []
+   },
+   "cor-tela-impressao": {
+    "texto": "A cor da tela é luz e a da impressão é tinta, por isso azul e verde muito vivos saem mais apagados. Faça uma prova antes da tiragem.",
+    "chaves": "diferente cmyk rgb monitor apagada",
+    "refs": []
+   }
+  }
+ },
+ "arte/vetor": {
+  "chaves": "curvas corel illustrator svg",
+  "ramos": {
+   "o-que-e": {
+    "texto": "Vetor é desenho feito de curvas, que pode crescer sem perder qualidade. SVG, CDR, AI e PDF costumam guardar vetor. PNG e JPG são pixels.",
+    "chaves": "diferenca pixel aumentar ampliar",
+    "refs": []
+   },
+   "quando-pedir": {
+    "texto": "Peça vetor para logotipo, recorte e serigrafia. Para foto e pintura use imagem em alta resolução, porque vetor perde o degradê.",
+    "chaves": "logo logotipo marca",
+    "refs": []
+   },
+   "curvas-bezier": {
+    "texto": "Curva Bézier é definida por pontos e alças. Poucos pontos bem colocados deixam a curva mais limpa e o arquivo mais leve.",
+    "chaves": "pontos alcas nos",
+    "refs": []
+   }
+  }
+ },
+ "arte/posicao": {
+  "chaves": "lugar local medida estampa",
+  "ramos": {
+   "peito": {
+    "texto": "Estampa pequena no peito esquerdo costuma ter de 8 a 10 cm de largura, com o centro entre 18 e 20 cm abaixo do ombro.",
+    "chaves": "bolso esquerdo pequena logo",
+    "refs": []
+   },
+   "frente": {
+    "texto": "Estampa central de frente em camiseta adulta costuma ter de 28 a 32 cm de largura e começar de 6 a 8 cm abaixo da gola.",
+    "chaves": "central grande gola adulta",
+    "refs": []
+   },
+   "costas": {
+    "texto": "Estampa de costas costuma ter de 28 a 35 cm de largura e começar de 10 a 12 cm abaixo da gola.",
+    "chaves": "atras costa",
+    "refs": []
+   },
+   "infantil": {
+    "texto": "Em camiseta infantil reduza a estampa para 18 a 24 cm de largura, conforme o tamanho da peça.",
+    "chaves": "crianca menino menina kids",
+    "refs": []
+   }
+  }
+ },
+ "cuidados/lavagem": {
+  "chaves": "lavar limpar conservar durar",
+  "ramos": {
+   "geral": {
+    "texto": "Lave do avesso, com água fria e sabão neutro. Não use alvejante nem deixe de molho. Espere 48 horas antes da primeira lavagem.",
+    "chaves": "lavar primeira vez maquina agua",
+    "refs": []
+   },
+   "secagem": {
+    "texto": "Seque à sombra e do avesso. Secadora quente encurta a vida da estampa.",
+    "chaves": "secar secadora sol varal",
+    "refs": []
+   },
+   "ferro": {
+    "texto": "Não passe ferro direto sobre a estampa. Passe do avesso ou com um pano por cima, em temperatura baixa.",
+    "chaves": "passar quente derreter",
+    "refs": []
+   }
+  }
+ },
+ "producao/prensa": {
+  "chaves": "maquina termica equipamento",
+  "ramos": {
+   "marca-quadrada": {
+    "texto": "Marca quadrada da prensa no tecido vem de calor ou pressão demais. Baixe a temperatura, use papel ou espuma por baixo e solte a marca com vapor.",
+    "chaves": "marcou brilho quadrado mancha",
+    "refs": []
+   },
+   "mancha-amarela": {
+    "texto": "Tecido amarelado depois da prensa é excesso de calor ou de tempo. Reduza 10 °C por vez e faça teste em retalho.",
+    "chaves": "amarelou queimou queimado amarela",
+    "refs": []
+   },
+   "umidade": {
+    "texto": "Umidade no tecido causa falha e bolha. Prense a peça vazia por 5 segundos antes de aplicar.",
+    "chaves": "bolha molhado falha pre prensagem",
+    "refs": []
+   }
+  }
+ }
+}

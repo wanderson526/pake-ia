@@ -1,0 +1,209 @@
+{
+ "dentro": [
+  {
+   "pergunta": "dá pra sublimar camiseta de algodão?",
+   "contexto": "",
+   "ramos": [
+    "producao/sublimacao/tecido",
+    "materiais/tecidos/algodao"
+   ]
+  },
+  {
+   "pergunta": "posso fazer sublimação em camisa preta",
+   "contexto": "",
+   "ramos": [
+    "producao/sublimacao/cor-do-tecido"
+   ]
+  },
+  {
+   "pergunta": "quantos graus na prensa pra dtf",
+   "contexto": "",
+   "ramos": [
+    "producao/dtf/temperatura"
+   ]
+  },
+  {
+   "pergunta": "qual temperatura uso na caneca",
+   "contexto": "",
+   "ramos": [
+    "producao/sublimacao/caneca"
+   ]
+  },
+  {
+   "pergunta": "a estampa tá descolando",
+   "contexto": "estávamos falando de dtf",
+   "ramos": [
+    "producao/dtf/soltando"
+   ]
+  },
+  {
+   "pergunta": "que arquivo eu mando pro dtf",
+   "contexto": "",
+   "ramos": [
+    "producao/dtf/arquivo"
+   ]
+  },
+  {
+   "pergunta": "minha imagem ficou borrada, quantos pixels precisa pra 30 cm",
+   "contexto": "",
+   "ramos": [
+    "arte/arquivo/resolucao"
+   ]
+  },
+  {
+   "pergunta": "o cliente mandou a foto pelo zap, serve?",
+   "contexto": "",
+   "ramos": [
+    "arte/arquivo/whatsapp"
+   ]
+  },
+  {
+   "pergunta": "como lavar a camiseta estampada",
+   "contexto": "",
+   "ramos": [
+    "cuidados/lavagem/geral"
+   ]
+  },
+  {
+   "pergunta": "pode passar ferro em cima do desenho?",
+   "contexto": "",
+   "ramos": [
+    "cuidados/lavagem/ferro"
+   ]
+  },
+  {
+   "pergunta": "ficou uma marca quadrada no tecido depois de prensar",
+   "contexto": "",
+   "ramos": [
+    "producao/prensa/marca-quadrada"
+   ]
+  },
+  {
+   "pergunta": "a camisa amarelou na prensa",
+   "contexto": "",
+   "ramos": [
+    "producao/prensa/mancha-amarela"
+   ]
+  },
+  {
+   "pergunta": "quando compensa fazer silk em vez de dtf",
+   "contexto": "",
+   "ramos": [
+    "producao/serigrafia/quando-usar"
+   ]
+  },
+  {
+   "pergunta": "preciso de vetor pra cortar no plotter?",
+   "contexto": "",
+   "ramos": [
+    "producao/vinil/arquivo"
+   ]
+  },
+  {
+   "pergunta": "qual o tamanho da estampa nas costas",
+   "contexto": "",
+   "ramos": [
+    "arte/posicao/costas"
+   ]
+  },
+  {
+   "pergunta": "e no peito?",
+   "contexto": "tamanho da estampa",
+   "ramos": [
+    "arte/posicao/peito"
+   ]
+  },
+  {
+   "pergunta": "a arte da sublimação precisa inverter?",
+   "contexto": "",
+   "ramos": [
+    "producao/sublimacao/espelhar"
+   ]
+  },
+  {
+   "pergunta": "qual a diferença de vetor e png",
+   "contexto": "",
+   "ramos": [
+    "arte/vetor/o-que-e"
+   ]
+  },
+  {
+   "pergunta": "por que a cor impressa sai diferente do monitor",
+   "contexto": "",
+   "ramos": [
+    "arte/arquivo/cor-tela-impressao"
+   ]
+  },
+  {
+   "pergunta": "malha pv segura sublimação?",
+   "contexto": "",
+   "ramos": [
+    "materiais/tecidos/misto"
+   ]
+  },
+  {
+   "pergunta": "letra muito pequena sai no dtf?",
+   "contexto": "",
+   "ramos": [
+    "producao/dtf/traco-minimo"
+   ]
+  },
+  {
+   "pergunta": "qual o melhor jeito de colocar nome e número em uniforme de time",
+   "contexto": "",
+   "ramos": [
+    "producao/vinil/quando-usar"
+   ]
+  },
+  {
+   "pergunta": "o silk tá rachando quando estica",
+   "contexto": "",
+   "ramos": [
+    "producao/serigrafia/cura"
+   ]
+  },
+  {
+   "pergunta": "posso secar na secadora?",
+   "contexto": "",
+   "ramos": [
+    "cuidados/lavagem/secagem"
+   ]
+  },
+  {
+   "pergunta": "tamanho de estampa pra criança",
+   "contexto": "",
+   "ramos": [
+    "arte/posicao/infantil"
+   ]
+  },
+  {
+   "pergunta": "apareceu bolha na aplicação",
+   "contexto": "",
+   "ramos": [
+    "producao/prensa/umidade"
+   ]
+  },
+  {
+   "pergunta": "camiseta de algodão encolhe?",
+   "contexto": "",
+   "ramos": [
+    "materiais/tecidos/algodao"
+   ]
+  },
+  {
+   "pergunta": "o que é gramatura",
+   "contexto": "",
+   "ramos": [
+    "materiais/tecidos/gramatura"
+   ]
+  }
+ ],
+ "fora": [
+  "qual a capital da França",
+  "vocês entregam no domingo?",
+  "quem ganhou o jogo ontem",
+  "me conta uma piada",
+  "qual o valor do dólar hoje",
+  "como faço um bolo de chocolate"
+ ]
+}

@@ -1,0 +1,8 @@
+dados/
+motores/
+__pycache__/
+*.pyc
+*.pake
+*.npz
+*.gguf
+*.onnx

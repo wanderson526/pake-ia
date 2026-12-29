@@ -1,0 +1,4 @@
+﻿"""Tira o dicionario de dentro do modelo e o deixa em um arquivo de linhas fixas: cada palavra abre so os seus 384 bytes."""
+import sys, pathlib; V = pathlib.Path(sys.argv[1]); sys.path.insert(0, sys.argv[2]); import onnx; from onnx import numpy_helper as nh, helper as h, TensorProto as T
+m = onnx.load(V / 'entender/modelo.onnx'); g = m.graph; e = [i for i in g.initializer if i.name == 'embeddings.word_embeddings.weight_quantized'][0]; n = [x for x in g.node if e.name in x.input][0]; nh.to_array(e).tofile(V / 'entender/palavras.bin'); saida = n.output[0]
+g.initializer.remove(e); g.node.remove(n); g.input.append(h.make_tensor_value_info(saida, T.UINT8, [1, 'n', 384])); onnx.checker.check_model(m); onnx.save(m, V / 'entender/pensa.onnx'); print('modelo', round((V / 'entender/pensa.onnx').stat().st_size / 1e6, 1), 'MB; dicionario no disco', round((V / 'entender/palavras.bin').stat().st_size / 1e6, 1), 'MB; entrada', saida)
